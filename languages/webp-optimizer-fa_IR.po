@@ -1,0 +1,903 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WebP Optimizer 1.2.0\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: WebP Optimizer build script\n"
+
+msgid "WebP Optimizer"
+msgstr "بهینه‌ساز WebP"
+
+msgid "Converts JPEG and PNG images in the Media Library to WebP and serves the WebP versions to browsers that support them, with safe fallback to the original files."
+msgstr "تصاویر JPEG و PNG کتابخانه رسانه را به WebP تبدیل می‌کند و نسخه WebP را به مرورگرهای سازگار می‌فرستد؛ در غیر این صورت فایل اصلی نمایش داده می‌شود."
+
+msgid "Overview"
+msgstr "نمای کلی"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Tools"
+msgstr "ابزارها"
+
+msgid "Dashboard"
+msgstr "پیشخوان"
+
+msgid "WebP"
+msgstr "WebP"
+
+msgid "Total images"
+msgstr "کل تصاویر"
+
+msgid "Converted"
+msgstr "تبدیل‌شده"
+
+msgid "Pending"
+msgstr "در صف"
+
+msgid "Failed"
+msgstr "ناموفق"
+
+msgid "Skipped"
+msgstr "ردشده"
+
+msgid "Excluded"
+msgstr "مستثنی"
+
+msgid "Storage saved"
+msgstr "فضای ذخیره‌سازی صرفه‌جویی‌شده"
+
+msgid "Size before and after"
+msgstr "حجم قبل و بعد"
+
+msgid "Total size of converted images: original files versus their WebP versions (originals are kept on disk)."
+msgstr "حجم کل تصاویر تبدیل‌شده: فایل‌های اصلی در مقابل نسخه‌های WebP (فایل‌های اصلی روی دیسک باقی می‌مانند)."
+
+msgid "Before (original)"
+msgstr "قبل (اصلی)"
+
+msgid "After (WebP)"
+msgstr "بعد (WebP)"
+
+msgid "Difference"
+msgstr "اختلاف"
+
+msgid "Relative size of WebP versus original"
+msgstr "نسبت حجم WebP به فایل اصلی"
+
+msgid "Before: %1$s → After: %2$s — saved %3$s (%4$s%% smaller)."
+msgstr "قبل: %1$s ← بعد: %2$s — صرفه‌جویی %3$s (%4$s٪ کوچک‌تر)."
+
+msgid "No converted images yet. Start conversion to see the size difference."
+msgstr "هنوز تصویری تبدیل نشده است. برای دیدن اختلاف حجم، تبدیل را شروع کنید."
+
+msgid "Library overview"
+msgstr "نمای کلی کتابخانه"
+
+msgid "All tracked files"
+msgstr "همه فایل‌های پیگیری‌شده"
+
+msgid "View list"
+msgstr "مشاهده فهرست"
+
+msgid "Image lists"
+msgstr "فهرست تصاویر"
+
+msgid "Browse pending, failed, skipped or excluded images. Click a status card above to jump here."
+msgstr "تصاویر در صف، ناموفق، ردشده یا مستثنی را ببینید. روی کارت وضعیت بالا کلیک کنید تا به اینجا بروید."
+
+msgid "Image status"
+msgstr "وضعیت تصویر"
+
+msgid "Previous"
+msgstr "قبلی"
+
+msgid "Next"
+msgstr "بعدی"
+
+msgid "Select a status to load the list."
+msgstr "یک وضعیت را انتخاب کنید تا فهرست بارگذاری شود."
+
+msgid "Loading list…"
+msgstr "در حال بارگذاری فهرست…"
+
+msgid "No images in this status."
+msgstr "در این وضعیت تصویری نیست."
+
+msgid "%1$s — %2$s images"
+msgstr "%1$s — %2$s تصویر"
+
+msgid "Page %1$s of %2$s"
+msgstr "صفحه %1$s از %2$s"
+
+msgid "Size name"
+msgstr "نام اندازه"
+
+msgid "Original"
+msgstr "اصلی"
+
+msgid "Conversion progress"
+msgstr "پیشرفت تبدیل"
+
+msgid "Idle"
+msgstr "آماده"
+
+msgid "Start conversion"
+msgstr "شروع تبدیل"
+
+msgid "Pause"
+msgstr "توقف موقت"
+
+msgid "Resume"
+msgstr "ادامه"
+
+msgid "Cancel job"
+msgstr "لغو کار"
+
+msgid "Images are processed in small batches. Keep this page open for the fastest progress; with background processing enabled the job also continues via WP-Cron and resumes automatically after reloads or interruptions."
+msgstr "تصاویر در دسته‌های کوچک پردازش می‌شوند. برای بیشترین سرعت این صفحه را باز نگه دارید؛ با فعال بودن پردازش پس‌زمینه، کار از طریق WP-Cron هم ادامه می‌یابد و پس از بارگذاری مجدد یا قطع شدن، به‌صورت خودکار از سر گرفته می‌شود."
+
+msgid "Delivery status"
+msgstr "وضعیت ارائه"
+
+msgid "Image engine:"
+msgstr "موتور تصویر:"
+
+msgid "none"
+msgstr "هیچ‌کدام"
+
+msgid "Automatic conversion of new uploads"
+msgstr "تبدیل خودکار آپلودهای جدید"
+
+msgid "WordPress image URL replacement"
+msgstr "جایگزینی آدرس تصاویر وردپرس"
+
+msgid "Responsive srcset optimization"
+msgstr "بهینه‌سازی srcset واکنش‌گرا"
+
+msgid "HTML optimization (lazy-load attributes, hard-coded images)"
+msgstr "بهینه‌سازی HTML (صفات بارگذاری تنبل و تصاویر ثابت)"
+
+msgid "CSS background images"
+msgstr "تصاویر پس‌زمینه CSS"
+
+msgid "(including local stylesheet files)"
+msgstr "(از جمله فایل‌های استایل محلی)"
+
+msgid "WebP URLs are only sent to browsers that support WebP, and only for images whose WebP file exists. All other visitors receive the original JPEG/PNG files, which are never modified."
+msgstr "آدرس‌های WebP فقط به مرورگرهای سازگار و فقط برای تصاویری که فایل WebP دارند ارسال می‌شود. سایر بازدیدکنندگان همان فایل‌های JPEG/PNG اصلی را دریافت می‌کنند که هرگز تغییر داده نمی‌شوند."
+
+msgid "No image engine with WebP support is available. Ask your host to enable the Imagick or GD PHP extension with WebP support."
+msgstr "هیچ موتور تصویری با پشتیبانی از WebP در دسترس نیست. از میزبان خود بخواهید افزونه Imagick یا GD پی‌اچ‌پی را با پشتیبانی WebP فعال کند."
+
+msgid "Other image optimizers are active: %s. WebP Optimizer uses its own file names and works alongside them, but disabling their WebP conversion avoids duplicate CPU work and disk usage."
+msgstr "بهینه‌سازهای تصویر دیگری فعال هستند: %s. بهینه‌ساز WebP از نام‌های فایل خودش استفاده می‌کند و در کنار آن‌ها کار می‌کند، اما غیرفعال کردن تبدیل WebP در آن افزونه‌ها از کار تکراری پردازنده و مصرف فضای دیسک جلوگیری می‌کند."
+
+msgid "WebP Optimizer sections"
+msgstr "بخش‌های بهینه‌ساز WebP"
+
+msgid "Developed by %s"
+msgstr "توسعه‌یافته توسط %s"
+
+msgid "Amirreza Heydari"
+msgstr "امیررضا حیدری"
+
+msgid "Conversion"
+msgstr "تبدیل"
+
+msgid "Automatic conversion"
+msgstr "تبدیل خودکار"
+
+msgid "Convert new uploads automatically"
+msgstr "تبدیل خودکار آپلودهای جدید"
+
+msgid "Also covers edited images and regenerated thumbnails (WordPress and WooCommerce). Conversion runs at the end of the upload request or in the background, never while a visitor loads a page."
+msgstr "تصاویر ویرایش‌شده و بندانگشتی‌های بازتولیدشده (وردپرس و ووکامرس) را هم پوشش می‌دهد. تبدیل در پایان درخواست آپلود یا در پس‌زمینه انجام می‌شود، نه هنگام بارگذاری صفحه توسط بازدیدکننده."
+
+msgid "WebP quality"
+msgstr "کیفیت WebP"
+
+msgid "1–100. 82 is a good balance between size and visual quality. Applies to new conversions; use “Regenerate” after deleting WebP files to re-encode existing ones."
+msgstr "۱ تا ۱۰۰. عدد ۸۲ تعادل خوبی بین حجم و کیفیت بصری است. فقط روی تبدیل‌های جدید اعمال می‌شود؛ برای رمزگذاری مجدد فایل‌های موجود، پس از حذف فایل‌های WebP از «بازتولید» استفاده کنید."
+
+msgid "PNG encoding"
+msgstr "رمزگذاری PNG"
+
+msgid "Use lossless WebP for PNG images"
+msgstr "استفاده از WebP بدون‌افت برای تصاویر PNG"
+
+msgid "Pixel-perfect for logos and screenshots, but larger files. Transparency is preserved in both modes."
+msgstr "برای لوگو و اسکرین‌شات بدون افت پیکسل، ولی فایل‌ها بزرگ‌تر می‌شوند. شفافیت در هر دو حالت حفظ می‌شود."
+
+msgid "Original files"
+msgstr "فایل‌های اصلی"
+
+msgid "Preserve original files"
+msgstr "نگه‌داشتن فایل‌های اصلی"
+
+msgid "Always on: originals are the fallback for browsers without WebP support and the source for WordPress/WooCommerce thumbnail regeneration. WebP files are stored next to them (photo.jpg → photo.jpg.webp) and originals are never modified."
+msgstr "همیشه فعال است: فایل‌های اصلی برای مرورگرهای بدون WebP و منبع بازتولید بندانگشتی وردپرس/ووکامرس هستند. فایل‌های WebP کنار آن‌ها ذخیره می‌شوند (photo.jpg ← photo.jpg.webp) و فایل اصلی هرگز تغییر نمی‌کند."
+
+msgid "Larger results"
+msgstr "نتایج بزرگ‌تر"
+
+msgid "Discard WebP files that are not smaller than the original"
+msgstr "حذف فایل‌های WebP که کوچک‌تر از اصل نیستند"
+
+msgid "Such images keep being served in their original format."
+msgstr "این تصاویر همچنان با قالب اصلی ارائه می‌شوند."
+
+msgid "Batch size"
+msgstr "اندازه دسته"
+
+msgid "Images per database fetch. Each request also stops after a few seconds, so this rarely needs changing."
+msgstr "تعداد تصاویر در هر خواندن از پایگاه‌داده. هر درخواست چند ثانیه بیشتر طول نمی‌کشد، بنابراین معمولاً نیازی به تغییر نیست."
+
+msgid "Background processing"
+msgstr "پردازش پس‌زمینه"
+
+msgid "Continue jobs with WP-Cron when the dashboard is closed"
+msgstr "ادامه کارها با WP-Cron وقتی پیشخوان بسته است"
+
+msgid "Delivery"
+msgstr "ارائه"
+
+msgid "WebP URL replacement"
+msgstr "جایگزینی آدرس WebP"
+
+msgid "Return WebP URLs from WordPress image functions"
+msgstr "برگرداندن آدرس‌های WebP از توابع تصویر وردپرس"
+
+msgid "wp_get_attachment_image, image_downsize, wp_get_attachment_url and friends — covers themes, WooCommerce products, galleries, variations and cart thumbnails."
+msgstr "توابعی مثل wp_get_attachment_image، image_downsize و wp_get_attachment_url — قالب‌ها، محصولات ووکامرس، گالری‌ها، تنوع‌ها و بندانگشتی سبد خرید را پوشش می‌دهد."
+
+msgid "Responsive images"
+msgstr "تصاویر واکنش‌گرا"
+
+msgid "Use WebP in srcset"
+msgstr "استفاده از WebP در srcset"
+
+msgid "Every srcset candidate that has a WebP version is replaced; sizes attributes are untouched."
+msgstr "هر گزینه srcset که نسخه WebP داشته باشد جایگزین می‌شود؛ صفت sizes دست نخورده می‌ماند."
+
+msgid "HTML optimization"
+msgstr "بهینه‌سازی HTML"
+
+msgid "Rewrite image URLs in the final page HTML"
+msgstr "بازنویسی آدرس تصاویر در HTML نهایی صفحه"
+
+msgid "Handles src, srcset, data-src, data-srcset and other lazy-loading attributes in markup that bypasses WordPress functions (page builders, widgets, theme options). Uses the WordPress HTML API, not regular expressions."
+msgstr "صفات src، srcset، data-src، data-srcset و دیگر صفات بارگذاری تنبل را در نشانه‌گذاری‌هایی که از توابع وردپرس عبور نمی‌کنند (صفحه‌سازها، ابزارک‌ها، تنظیمات قالب) پردازش می‌کند. از API اچ‌تی‌ام‌ال وردپرس استفاده می‌کند، نه از عبارات منظم."
+
+msgid "Rewrite url() in inline styles and <style> blocks"
+msgstr "بازنویسی url() در استایل‌های درون‌خطی و بلوک‌های <style>"
+
+msgid "Also optimize local stylesheet files (recommended for Elementor backgrounds)"
+msgstr "بهینه‌سازی فایل‌های استایل محلی هم انجام شود (پیشنهادی برای پس‌زمینه‌های المنتور)"
+
+msgid "Original CSS files are never changed. A rewritten copy is stored in uploads/webp-optimizer/css and linked only for WebP browsers. External stylesheets are ignored."
+msgstr "فایل‌های CSS اصلی هرگز تغییر نمی‌کنند. یک کپی بازنویسی‌شده در uploads/webp-optimizer/css ذخیره می‌شود و فقط برای مرورگرهای WebP لینک می‌شود. استایل‌شیت‌های خارجی نادیده گرفته می‌شوند."
+
+msgid "Browser detection"
+msgstr "تشخیص مرورگر"
+
+msgid "Accept header + User-Agent fallback (recommended)"
+msgstr "هدر Accept به‌همراه پشتیبان User-Agent (پیشنهادی)"
+
+msgid "Accept header only"
+msgstr "فقط هدر Accept"
+
+msgid "Safari supports WebP but does not announce it in the Accept header of page requests. The fallback recognizes Safari 16+, iOS 14+, Chrome, Edge and Firefox; unknown browsers always get the originals."
+msgstr "سافاری از WebP پشتیبانی می‌کند ولی در هدر Accept درخواست صفحه اعلام نمی‌کند. پشتیبان، سافاری ۱۶ به بالا، iOS ۱۴ به بالا، کروم، اج و فایرفاکس را تشخیص می‌دهد؛ مرورگرهای ناشناخته همیشه فایل اصلی را می‌گیرند."
+
+msgid "Server rewrite (optional)"
+msgstr "بازنویسی سرور (اختیاری)"
+
+msgid "Add content-negotiation rules to uploads/.htaccess (Apache/LiteSpeed)"
+msgstr "افزودن قوانین مذاکره محتوا به uploads/.htaccess (آپاچی/لایت‌اسپید)"
+
+msgid "Serves photo.jpg.webp for requests to photo.jpg when the browser accepts WebP, with \"Vary: Accept\". Useful for image URLs in external files; PHP delivery keeps working without it."
+msgstr "وقتی مرورگر WebP را بپذیرد، درخواست photo.jpg را با photo.jpg.webp پاسخ می‌دهد و هدر «Vary: Accept» را می‌فرستد. برای آدرس‌های تصویر در فایل‌های خارجی مفید است؛ ارائه با پی‌اچ‌پی بدون آن هم کار می‌کند."
+
+msgid "Exclusions"
+msgstr "استثناها"
+
+msgid "Directories"
+msgstr "پوشه‌ها"
+
+msgid "One per line, relative to the uploads folder (e.g. 2021/05 or revslider)."
+msgstr "هر خط یکی، نسبت به پوشه آپلودها (مثلاً 2021/05 یا revslider)."
+
+msgid "Attachment IDs"
+msgstr "شناسه پیوست‌ها"
+
+msgid "Comma separated. All sizes of these images keep their original format."
+msgstr "با کاما جدا کنید. همه اندازه‌های این تصاویر قالب اصلی خود را نگه می‌دارند."
+
+msgid "URLs or file names"
+msgstr "آدرس‌ها یا نام فایل‌ها"
+
+msgid "One pattern per line, matched anywhere in the URL; * is a wildcard (e.g. logo, 2024/06/banner-*.png)."
+msgstr "هر خط یک الگو، در هر جای آدرس تطبیق داده می‌شود؛ * به‌معنای هر چیزی است (مثلاً logo یا 2024/06/banner-*.png)."
+
+msgid "File extensions"
+msgstr "پسوند فایل‌ها"
+
+msgid "Checked extensions are excluded from conversion and delivery."
+msgstr "پسوندهای علامت‌خورده از تبدیل و ارائه مستثنی می‌شوند."
+
+msgid "Uninstall"
+msgstr "حذف افزونه"
+
+msgid "Clean up"
+msgstr "پاک‌سازی"
+
+msgid "Delete all WebP images created by the plugin when the plugin is deleted"
+msgstr "حذف همه تصاویر WebP ساخته‌شده توسط افزونه هنگام حذف افزونه"
+
+msgid "When the plugin is deleted from the Plugins screen, every WebP file it generated is removed from the uploads folder (including leftovers), page caches are purged and the site keeps working with the original images. Settings and the status table are always removed on uninstall. Original images are never touched. Tip: “Delete all WebP files” on the Tools tab does the same now, in batches with progress."
+msgstr "وقتی افزونه از صفحه افزونه‌ها حذف شود، همه فایل‌های WebP ساخته‌شده (از جمله باقیمانده‌ها) از پوشه آپلود حذف می‌شوند، کش صفحات پاک می‌شود و سایت با تصاویر اصلی به کار ادامه می‌دهد. تنظیمات و جدول وضعیت همیشه هنگام حذف پاک می‌شوند. تصاویر اصلی هرگز دست نخورده می‌مانند. نکته: «حذف همه فایل‌های WebP» در زبانه ابزارها همین کار را همین حالا، به‌صورت دسته‌ای و با نمایش پیشرفت انجام می‌دهد."
+
+msgid "Scan media library"
+msgstr "اسکن کتابخانه رسانه"
+
+msgid "Registers every JPEG/PNG of the Media Library (all sizes) and of the uploads directory, and detects existing WebP files."
+msgstr "همه JPEG/PNGهای کتابخانه رسانه (همه اندازه‌ها) و پوشه آپلودها را ثبت می‌کند و فایل‌های WebP موجود را تشخیص می‌دهد."
+
+msgid "Scan now"
+msgstr "اسکن کن"
+
+msgid "Retry failed images"
+msgstr "تلاش مجدد تصاویر ناموفق"
+
+msgid "Moves all failed images back to the queue and starts converting."
+msgstr "همه تصاویر ناموفق را دوباره به صف برمی‌گرداند و تبدیل را شروع می‌کند."
+
+msgid "Retry failed"
+msgstr "تلاش مجدد ناموفق‌ها"
+
+msgid "Regenerate missing WebP files"
+msgstr "بازتولید فایل‌های WebP گم‌شده"
+
+msgid "Checks every converted image on disk and re-creates WebP files that were deleted or are older than their source (e.g. after thumbnail regeneration)."
+msgstr "هر تصویر تبدیل‌شده را روی دیسک بررسی می‌کند و فایل‌های WebP حذف‌شده یا قدیمی‌تر از منبع را دوباره می‌سازد (مثلاً پس از بازتولید بندانگشتی)."
+
+msgid "Regenerate missing"
+msgstr "بازتولید گم‌شده‌ها"
+
+msgid "Delete all WebP files"
+msgstr "حذف همه فایل‌های WebP"
+
+msgid "Removes every WebP file created by this plugin in safe batches. Original images are not touched and the site immediately falls back to them. Images can be converted again later."
+msgstr "همه فایل‌های WebP ساخته‌شده توسط این افزونه را در دسته‌های امن حذف می‌کند. تصاویر اصلی دست نخورده می‌مانند و سایت بلافاصله به آن‌ها برمی‌گردد. بعداً می‌توانید دوباره تبدیل کنید."
+
+msgid "Delete WebP files"
+msgstr "حذف فایل‌های WebP"
+
+msgid "Clear plugin cache"
+msgstr "پاک کردن کش افزونه"
+
+msgid "Clears cached file checks and stylesheet copies and purges supported page caches (LiteSpeed, WP Rocket, W3TC, …)."
+msgstr "بررسی‌های کش‌شده فایل و کپی‌های استایل‌شیت را پاک می‌کند و کش صفحات پشتیبانی‌شده (لایت‌اسپید، WP Rocket، W3TC و …) را خالی می‌کند."
+
+msgid "Clear cache"
+msgstr "پاک کردن کش"
+
+msgid "Compatibility diagnostics"
+msgstr "عیب‌یابی سازگاری"
+
+msgid "Run diagnostics"
+msgstr "اجرای عیب‌یابی"
+
+msgid "Not run yet."
+msgstr "هنوز اجرا نشده است."
+
+msgid "Failed images"
+msgstr "تصاویر ناموفق"
+
+msgid "Refresh"
+msgstr "بازنشانی"
+
+msgid "Loading…"
+msgstr "در حال بارگذاری…"
+
+msgid "Log"
+msgstr "گزارش"
+
+msgid "Clear log"
+msgstr "پاک کردن گزارش"
+
+msgid "Scanning media library…"
+msgstr "در حال اسکن کتابخانه رسانه…"
+
+msgid "Converting images…"
+msgstr "در حال تبدیل تصاویر…"
+
+msgid "Checking existing WebP files…"
+msgstr "در حال بررسی فایل‌های WebP موجود…"
+
+msgid "Deleting WebP files…"
+msgstr "در حال حذف فایل‌های WebP…"
+
+msgid "%1$s of %2$s checked, %3$s WebP files deleted"
+msgstr "%1$s از %2$s بررسی شد، %3$s فایل WebP حذف شد"
+
+msgid "Delete ALL WebP files created by this plugin? Original images stay untouched and the site will serve them instead. You can convert again later."
+msgstr "همه فایل‌های WebP ساخته‌شده توسط این افزونه حذف شوند؟ تصاویر اصلی دست نخورده می‌مانند و سایت آن‌ها را ارائه می‌دهد. بعداً می‌توانید دوباره تبدیل کنید."
+
+msgid "File"
+msgstr "فایل"
+
+msgid "ID"
+msgstr "شناسه"
+
+msgid "Reason"
+msgstr "دلیل"
+
+msgid "Attempts"
+msgstr "تلاش‌ها"
+
+msgid "Updated (UTC)"
+msgstr "به‌روزرسانی (UTC)"
+
+msgid "Time"
+msgstr "زمان"
+
+msgid "Level"
+msgstr "سطح"
+
+msgid "Message"
+msgstr "پیام"
+
+msgid "Details"
+msgstr "جزئیات"
+
+msgid "Paused"
+msgstr "متوقف‌شده"
+
+msgid "Another process is working (background task or another tab); waiting…"
+msgstr "فرآیند دیگری در حال کار است (وظیفه پس‌زمینه یا زبانه دیگر)؛ در حال انتظار…"
+
+msgid "Connection problem — retrying…"
+msgstr "مشکل ارتباط — تلاش مجدد…"
+
+msgid "Stopped after repeated errors. The job is saved; click Resume to continue."
+msgstr "پس از خطاهای مکرر متوقف شد. کار ذخیره شده است؛ برای ادامه روی «ادامه» کلیک کنید."
+
+msgid "Attachments: %1$s / %2$s"
+msgstr "پیوست‌ها: %1$s / %2$s"
+
+msgid "Directories: %1$s / %2$s"
+msgstr "پوشه‌ها: %1$s / %2$s"
+
+msgid "%s new files found"
+msgstr "%s فایل جدید پیدا شد"
+
+msgid "This run: %1$s processed, %2$s converted, %3$s failed, %4$s skipped"
+msgstr "این اجرا: %1$s پردازش شد، %2$s تبدیل شد، %3$s ناموفق، %4$s رد شد"
+
+msgid "%1$s checked, %2$s missing"
+msgstr "%1$s بررسی شد، %2$s گم‌شده"
+
+msgid "%s new upload(s) waiting for automatic conversion"
+msgstr "%s آپلود جدید در انتظار تبدیل خودکار"
+
+msgid "Last scan: %s"
+msgstr "آخرین اسکن: %s"
+
+msgid "never"
+msgstr "هرگز"
+
+msgid "Running diagnostics (this performs real HTTP requests)…"
+msgstr "در حال اجرای عیب‌یابی (درخواست‌های واقعی HTTP انجام می‌شود)…"
+
+msgid "No failed images."
+msgstr "تصویر ناموفقی وجود ندارد."
+
+msgid "The log is empty."
+msgstr "گزارش خالی است."
+
+msgid "Cancel the current job? Progress is kept and can be continued with “Start conversion”."
+msgstr "کار فعلی لغو شود؟ پیشرفت حفظ می‌شود و با «شروع تبدیل» قابل ادامه است."
+
+msgid "OK"
+msgstr "سالم"
+
+msgid "Warning"
+msgstr "هشدار"
+
+msgid "Error"
+msgstr "خطا"
+
+msgid "Info"
+msgstr "اطلاعات"
+
+msgid "You are not allowed to access this page."
+msgstr "اجازه دسترسی به این صفحه را ندارید."
+
+msgid "Not scanned"
+msgstr "اسکن‌نشده"
+
+msgid "%1$d / %2$d sizes"
+msgstr "%1$d / %2$d اندازه"
+
+msgid "%s%% smaller"
+msgstr "%s٪ کوچک‌تر"
+
+msgid "%d failed"
+msgstr "%d ناموفق"
+
+msgid "excluded"
+msgstr "مستثنی"
+
+msgid "You are not allowed to do this."
+msgstr "اجازه انجام این کار را ندارید."
+
+msgid "Unknown action."
+msgstr "عمل ناشناخته."
+
+msgid "The action failed. See the log on the Tools tab."
+msgstr "عمل ناموفق بود. گزارش را در زبانه ابزارها ببینید."
+
+msgid "%d failed image queued for retry."
+msgid_plural "%d failed images queued for retry."
+msgstr[0] "%d تصویر ناموفق برای تلاش مجدد در صف قرار گرفت."
+msgstr[1] "%d تصویر ناموفق برای تلاش مجدد در صف قرار گرفتند."
+
+msgid "Plugin cache cleared and page caches purged."
+msgstr "کش افزونه پاک شد و کش صفحات خالی شد."
+
+msgid "Every minute (WebP Optimizer)"
+msgstr "هر دقیقه (بهینه‌ساز WebP)"
+
+msgid "Environment"
+msgstr "محیط"
+
+msgid "PHP version"
+msgstr "نسخه PHP"
+
+msgid "WordPress version"
+msgstr "نسخه وردپرس"
+
+msgid "WordPress 6.2+ is required for the HTML API."
+msgstr "برای API اچ‌تی‌ام‌ال، وردپرس ۶٫۲ یا بالاتر لازم است."
+
+msgid "Web server"
+msgstr "وب‌سرور"
+
+msgid "Unknown"
+msgstr "نامشخص"
+
+msgid "PHP memory limit"
+msgstr "حد حافظه PHP"
+
+msgid "At least 256M is recommended for large images with GD."
+msgstr "برای تصاویر بزرگ با GD حداقل ۲۵۶ مگابایت پیشنهاد می‌شود."
+
+msgid "Max execution time"
+msgstr "حداکثر زمان اجرا"
+
+msgid "Unlimited"
+msgstr "نامحدود"
+
+msgid "Batches adapt to the limit automatically."
+msgstr "دسته‌ها به‌صورت خودکار با این محدودیت سازگار می‌شوند."
+
+msgid "WP-Cron"
+msgstr "WP-Cron"
+
+msgid "Disabled (DISABLE_WP_CRON)"
+msgstr "غیرفعال (DISABLE_WP_CRON)"
+
+msgid "Enabled"
+msgstr "فعال"
+
+msgid "Background conversion of uploads and bulk jobs relies on WP-Cron or a real cron calling wp-cron.php."
+msgstr "تبدیل پس‌زمینه آپلودها و کارهای دسته‌ای به WP-Cron یا کرون واقعی که wp-cron.php را صدا بزند وابسته است."
+
+msgid "Image engines"
+msgstr "موتورهای تصویر"
+
+msgid "Available"
+msgstr "در دسترس"
+
+msgid "Not available"
+msgstr "در دسترس نیست"
+
+msgid "Active engine"
+msgstr "موتور فعال"
+
+msgid "None"
+msgstr "هیچ‌کدام"
+
+msgid "Install the Imagick or GD extension with WebP support."
+msgstr "افزونه Imagick یا GD را با پشتیبانی WebP نصب کنید."
+
+msgid "EXIF orientation support"
+msgstr "پشتیبانی از جهت‌گیری EXIF"
+
+msgid "exif extension missing"
+msgstr "افزونه exif موجود نیست"
+
+msgid "File system and database"
+msgstr "سیستم فایل و پایگاه‌داده"
+
+msgid "Uploads directory writable"
+msgstr "پوشه آپلودها قابل نوشتن است"
+
+msgid "Yes"
+msgstr "بله"
+
+msgid "No"
+msgstr "خیر"
+
+msgid "Status table"
+msgstr "جدول وضعیت"
+
+msgid "Present (%s files tracked)"
+msgstr "موجود (%s فایل پیگیری می‌شود)"
+
+msgid "Missing — deactivate and reactivate the plugin"
+msgstr "وجود ندارد — افزونه را غیرفعال و دوباره فعال کنید"
+
+msgid "Server rewrite rules (optional)"
+msgstr "قوانین بازنویسی سرور (اختیاری)"
+
+msgid "Installed in uploads/.htaccess"
+msgstr "در uploads/.htaccess نصب شده"
+
+msgid "Enabled but not installed (server or permissions)"
+msgstr "فعال است ولی نصب نشده (سرور یا مجوزها)"
+
+msgid "Disabled (PHP delivery is used)"
+msgstr "غیرفعال (ارائه با پی‌اچ‌پی استفاده می‌شود)"
+
+msgid "Nginx: add this to the server block — "
+msgstr "Nginx: این را به بلوک سرور اضافه کنید — "
+
+msgid "Conversion self-test"
+msgstr "خودآزمایی تبدیل"
+
+msgid "Self-test"
+msgstr "خودآزمایی"
+
+msgid "GD functions are required to generate test images."
+msgstr "برای ساخت تصاویر آزمایشی به توابع GD نیاز است."
+
+msgid "Could not create a test directory in uploads."
+msgstr "نتوانست پوشه آزمایشی در آپلودها بسازد."
+
+msgid "JPEG to WebP"
+msgstr "JPEG به WebP"
+
+msgid "PNG transparency preserved"
+msgstr "شفافیت PNG حفظ شد"
+
+msgid "Alpha channel lost"
+msgstr "کانال آلفا از دست رفت"
+
+msgid "Compatibility"
+msgstr "سازگاری"
+
+msgid "Several optimizers converting the same images waste CPU and disk space. WebP Optimizer works alongside them (it uses its own file names), but disabling duplicate WebP conversion in the other plugin is recommended."
+msgstr "چند بهینه‌ساز که یک تصویر را تبدیل کنند پردازنده و فضای دیسک را هدر می‌دهند. بهینه‌ساز WebP در کنار آن‌ها کار می‌کند (از نام فایل خودش استفاده می‌کند)، ولی غیرفعال کردن تبدیل تکراری WebP در افزونه دیگر پیشنهاد می‌شود."
+
+msgid "PDEV Image Optimizer has automatic conversion enabled."
+msgstr "در PDEV Image Optimizer تبدیل خودکار فعال است."
+
+msgid "Other image optimizers"
+msgstr "سایر بهینه‌سازهای تصویر"
+
+msgid "None detected"
+msgstr "موردی پیدا نشد"
+
+msgid "Page cache"
+msgstr "کش صفحه"
+
+msgid "Pages differ for WebP and non-WebP browsers. The plugin sends \"Vary: Accept\" and registers a LiteSpeed Cache vary. Caches that ignore Vary must be configured to keep a separate WebP cache."
+msgstr "صفحات برای مرورگرهای با و بدون WebP متفاوت‌اند. افزونه هدر «Vary: Accept» می‌فرستد و یک متغیر در کش لایت‌اسپید ثبت می‌کند. کش‌هایی که Vary را نادیده می‌گیرند باید طوری تنظیم شوند که کش جداگانه برای WebP داشته باشند."
+
+msgid "Active — product, gallery, variation and cart images use the WordPress image API and are covered."
+msgstr "فعال — تصاویر محصول، گالری، تنوع و سبد خرید از API تصویر وردپرس استفاده می‌کنند و پوشش داده می‌شوند."
+
+msgid "Not active"
+msgstr "فعال نیست"
+
+msgid "Active — widget images are covered; enable \"Optimize local stylesheet files\" for background images in Elementor CSS files."
+msgstr "فعال — تصاویر ویجت‌ها پوشش داده می‌شوند؛ برای تصاویر پس‌زمینه در فایل‌های CSS المنتور گزینه «بهینه‌سازی فایل‌های استایل محلی» را فعال کنید."
+
+msgid "Frontend delivery"
+msgstr "ارائه در فرانت"
+
+msgid "WebP file served with correct MIME type"
+msgstr "فایل WebP با نوع MIME درست ارائه شد"
+
+msgid "no content type"
+msgstr "بدون نوع محتوا"
+
+msgid "If the MIME type is wrong, add \"AddType image/webp .webp\" (Apache) or \"image/webp webp;\" to mime.types (Nginx)."
+msgstr "اگر نوع MIME اشتباه است، «AddType image/webp .webp» را (آپاچی) یا «image/webp webp;» را به mime.types (Nginx) اضافه کنید."
+
+msgid "No converted images yet."
+msgstr "هنوز تصویری تبدیل نشده است."
+
+msgid "Frontend HTML"
+msgstr "HTML فرانت"
+
+msgid "All delivery options are disabled in Settings."
+msgstr "همه گزینه‌های ارائه در تنظیمات غیرفعال‌اند."
+
+msgid "Homepage (WebP browser)"
+msgstr "صفحه اصلی (مرورگر WebP)"
+
+msgid "The site could not request itself (loopback). Check the frontend manually."
+msgstr "سایت نتوانست خودش را درخواست کند (loopback). فرانت را دستی بررسی کنید."
+
+msgid "%1$d WebP URLs (%2$d missing on disk), %3$d JPEG/PNG URLs left"
+msgstr "%1$d آدرس WebP (%2$d روی دیسک نیست)، %3$d آدرس JPEG/PNG باقی مانده"
+
+msgid "Remaining JPEG/PNG URLs are images without a WebP version yet, excluded files or external images."
+msgstr "آدرس‌های JPEG/PNG باقی‌مانده تصاویر بدون نسخه WebP، فایل‌های مستثنی یا تصاویر خارجی هستند."
+
+msgid "Vary header on HTML"
+msgstr "هدر Vary روی HTML"
+
+msgid "missing"
+msgstr "وجود ندارد"
+
+msgid "A page cache or CDN in front of PHP may strip or replace it."
+msgstr "کش صفحه یا CDN جلوی پی‌اچ‌پی ممکن است آن را حذف یا جایگزین کند."
+
+msgid "Homepage (browser without WebP)"
+msgstr "صفحه اصلی (مرورگر بدون WebP)"
+
+msgid "%d WebP URLs (must be 0)"
+msgstr "%d آدرس WebP (باید ۰ باشد)"
+
+msgid "If WebP URLs appear here, a page cache is serving WebP markup to every browser."
+msgstr "اگر اینجا آدرس WebP دیده شود، یک کش صفحه نشانه‌گذاری WebP را به همه مرورگرها می‌دهد."
+
+msgid "Source file is missing."
+msgstr "فایل منبع وجود ندارد."
+
+msgid "File is outside the uploads directory."
+msgstr "فایل خارج از پوشه آپلودهاست."
+
+msgid "Source file is not readable (check permissions)."
+msgstr "فایل منبع قابل خواندن نیست (مجوزها را بررسی کنید)."
+
+msgid "Source file is empty."
+msgstr "فایل منبع خالی است."
+
+msgid "Existing WebP reused."
+msgstr "WebP موجود دوباره استفاده شد."
+
+msgid "Existing WebP detected."
+msgstr "WebP موجود شناسایی شد."
+
+msgid "Not a valid image (corrupted or unsupported file)."
+msgstr "تصویر معتبری نیست (فایل خراب یا پشتیبانی‌نشده)."
+
+msgid "Image exceeds the WebP maximum of 16383 pixels per side."
+msgstr "تصویر از حداکثر ۱۶۳۸۳ پیکسل در هر ضلع WebP بزرگ‌تر است."
+
+msgid "Animated PNG is not converted (animation would be lost)."
+msgstr "PNG متحرک تبدیل نمی‌شود (انیمیشن از بین می‌رود)."
+
+msgid "No image engine with WebP support (GD or Imagick) is available."
+msgstr "هیچ موتور تصویری با پشتیبانی WebP (GD یا Imagick) در دسترس نیست."
+
+msgid "Directory is not writable (check permissions)."
+msgstr "پوشه قابل نوشتن نیست (مجوزها را بررسی کنید)."
+
+msgid "Encoder produced an empty file."
+msgstr "رمزگذار فایل خالی تولید کرد."
+
+msgid "Encoded WebP failed validation."
+msgstr "اعتبارسنجی WebP رمزگذاری‌شده ناموفق بود."
+
+msgid "WebP was not smaller than the original; original is served."
+msgstr "WebP کوچک‌تر از اصل نبود؛ فایل اصلی ارائه می‌شود."
+
+msgid "Could not move the WebP file into place (check permissions)."
+msgstr "نتوانست فایل WebP را در جای نهایی قرار دهد (مجوزها را بررسی کنید)."
+
+msgid "Unsupported image type for GD."
+msgstr "نوع تصویر برای GD پشتیبانی نمی‌شود."
+
+msgid "GD could not decode the image (corrupted or truncated file)."
+msgstr "GD نتوانست تصویر را بخواند (فایل خراب یا ناقص)."
+
+msgid "GD failed to encode WebP."
+msgstr "GD نتوانست WebP را رمزگذاری کند."
+
+msgid "Imagick could not decode the image (corrupted or unsupported file)."
+msgstr "Imagick نتوانست تصویر را بخواند (فایل خراب یا پشتیبانی‌نشده)."
+
+msgid "Imagick failed to write WebP."
+msgstr "Imagick نتوانست WebP را بنویسد."
+
+msgid "Conversion was interrupted repeatedly (likely a memory or time limit)."
+msgstr "تبدیل چندبار قطع شد (احتمالاً محدودیت حافظه یا زمان)."
+
+msgid "Unsafe path."
+msgstr "مسیر ناامن."
+
+msgid "Excluded by settings"
+msgstr "طبق تنظیمات مستثنی شده"
+
+msgid "WebP missing, queued for regeneration"
+msgstr "WebP وجود ندارد؛ برای بازتولید در صف قرار گرفت"
+
+msgid "Plugin activated."
+msgstr "افزونه فعال شد."
+
+msgid "Plugin cache cleared."
+msgstr "کش افزونه پاک شد."
+
+msgid "Database insert failed."
+msgstr "درج در پایگاه‌داده ناموفق بود."
+
+msgid "Media scan started."
+msgstr "اسکن رسانه شروع شد."
+
+msgid "Conversion started."
+msgstr "تبدیل شروع شد."
+
+msgid "Job paused."
+msgstr "کار متوقف شد."
+
+msgid "Job resumed."
+msgstr "کار از سر گرفته شد."
+
+msgid "Verification of existing WebP files started."
+msgstr "بررسی فایل‌های WebP موجود شروع شد."
+
+msgid "Deletion of generated WebP files started."
+msgstr "حذف فایل‌های WebP ساخته‌شده شروع شد."
+
+msgid "uploads/.htaccess is not writable; server rewrite rules not installed."
+msgstr "فایل uploads/.htaccess قابل نوشتن نیست؛ قوانین بازنویسی سرور نصب نشد."
+
+msgid "HTML optimization failed; original markup served."
+msgstr "بهینه‌سازی HTML ناموفق بود؛ نشانه‌گذاری اصلی ارائه شد."
+
+msgid "Stylesheet optimization failed; original stylesheet served."
+msgstr "بهینه‌سازی استایل‌شیت ناموفق بود؛ استایل‌شیت اصلی ارائه شد."
+
+msgid "Admin action failed."
+msgstr "عمل مدیریتی ناموفق بود."
+
+msgid "Unsupported image type (%s)."
+msgstr "نوع تصویر پشتیبانی نمی‌شود (%s)."
+
+msgid "Image too large for available PHP memory (%1$dx%2$d)."
+msgstr "تصویر برای حافظه موجود PHP خیلی بزرگ است (%1$d×%2$d)."
+
+msgid "Unexpected error: %s"
+msgstr "خطای غیرمنتظره: %s"
+
+msgid "Imagick failed to encode WebP: %s"
+msgstr "Imagick نتوانست WebP را رمزگذاری کند: %s"
+
+msgid "%d failed file(s) queued for retry."
+msgstr "%d فایل ناموفق برای تلاش مجدد در صف قرار گرفت."
+
+msgid "Media scan finished: %d new file(s) registered."
+msgstr "اسکن رسانه تمام شد: %d فایل جدید ثبت شد."
+
+msgid "Verification finished: %d missing WebP file(s) queued."
+msgstr "بررسی تمام شد: %d فایل WebP گم‌شده در صف قرار گرفت."
+
+msgid "Conversion finished: %1$d converted, %2$d failed, %3$d skipped."
+msgstr "تبدیل تمام شد: %1$d تبدیل شد، %2$d ناموفق، %3$d رد شد."
+
+msgid "Deletion finished: %d WebP file(s) deleted."
+msgstr "حذف تمام شد: %d فایل WebP حذف شد."
+
+msgid "Quality changed from %1$d to %2$d. Existing WebP files keep their quality; new conversions use the new value."
+msgstr "کیفیت از %1$d به %2$d تغییر کرد. فایل‌های WebP موجود کیفیت خود را نگه می‌دارند؛ تبدیل‌های جدید از مقدار تازه استفاده می‌کنند."
+

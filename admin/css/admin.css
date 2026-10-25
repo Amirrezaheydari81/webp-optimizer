@@ -1,0 +1,693 @@
+/* WebP Optimizer admin — logical properties keep RTL admin screens correct. */
+
+.webpo-wrap {
+	max-width: 1180px;
+}
+
+.webpo-title {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-block-end: 4px;
+}
+
+.webpo-title .dashicons {
+	font-size: 28px;
+	width: 28px;
+	height: 28px;
+	color: #0a7a4b;
+}
+
+.webpo-version {
+	font-size: 11px;
+	font-weight: 500;
+	color: #50575e;
+	background: #edf7f1;
+	border: 1px solid #b8e0c8;
+	border-radius: 999px;
+	padding: 2px 9px;
+}
+
+.webpo-tabs {
+	margin-block-end: 18px;
+}
+
+.webpo-notice {
+	margin: 0 0 16px;
+	padding: 8px 12px;
+}
+
+/* ---------- Hero ---------- */
+
+.webpo-hero {
+	display: grid;
+	grid-template-columns: 1.5fr 1fr;
+	gap: 20px;
+	background:
+		radial-gradient(1200px 280px at 0% 0%, rgba(10, 122, 75, .12), transparent 55%),
+		radial-gradient(800px 240px at 100% 0%, rgba(34, 113, 177, .10), transparent 50%),
+		#fff;
+	border: 1px solid #d8e4dc;
+	border-radius: 14px;
+	padding: 22px 24px;
+	margin-block-end: 16px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, .04);
+}
+
+@media (max-width: 960px) {
+	.webpo-hero {
+		grid-template-columns: 1fr;
+	}
+}
+
+.webpo-hero-eyebrow {
+	margin: 0 0 4px;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: .06em;
+	text-transform: uppercase;
+	color: #0a7a4b;
+}
+
+.webpo-hero-title {
+	margin: 0 0 8px !important;
+	font-size: 22px !important;
+	font-weight: 650;
+	color: #1d2327;
+}
+
+.webpo-hero-meta {
+	margin: 0 0 12px;
+	font-size: 14px;
+	color: #50575e;
+	font-variant-numeric: tabular-nums;
+}
+
+.webpo-progress-hero {
+	height: 12px;
+	border-radius: 999px;
+	background: #eef3ef;
+	border: 1px solid #d8e4dc;
+}
+
+.webpo-hero-side {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 14px;
+	padding: 4px 0;
+}
+
+.webpo-hero-saved {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	padding: 12px 14px;
+	background: rgba(255, 255, 255, .72);
+	border: 1px solid #d8e4dc;
+	border-radius: 12px;
+	min-width: 180px;
+}
+
+.webpo-hero-saved-label {
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+	color: #646970;
+}
+
+.webpo-hero-saved-value {
+	font-size: 26px;
+	font-weight: 700;
+	line-height: 1.15;
+	color: #0a7a4b;
+	font-variant-numeric: tabular-nums;
+}
+
+.webpo-hero-saved-sub {
+	font-size: 13px;
+	font-weight: 600;
+	color: #2271b1;
+}
+
+.webpo-hero-actions {
+	margin: 0;
+}
+
+/* ---------- Cards ---------- */
+
+.webpo-grid {
+	display: grid;
+	gap: 12px;
+}
+
+.webpo-cards {
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+	margin-block-end: 16px;
+}
+
+.webpo-card {
+	background: #fff;
+	border: 1px solid #e2e4e7;
+	border-radius: 12px;
+	padding: 14px 15px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	border-block-start: 3px solid #c3c4c7;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, .03);
+	text-align: start;
+	transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+}
+
+.webpo-card-total { border-block-start-color: #646970; }
+.webpo-card-converted { border-block-start-color: #00a32a; }
+.webpo-card-pending { border-block-start-color: #dba617; }
+.webpo-card-failed { border-block-start-color: #d63638; }
+.webpo-card-skipped { border-block-start-color: #8c8f94; }
+.webpo-card-excluded { border-block-start-color: #9b59b6; }
+.webpo-card-saved { border-block-start-color: #2271b1; }
+
+.webpo-card-action {
+	cursor: pointer;
+	font: inherit;
+	color: inherit;
+	width: 100%;
+}
+
+.webpo-card-action:hover,
+.webpo-card-action:focus-visible,
+.webpo-card-action.is-active {
+	border-color: #0a7a4b;
+	box-shadow: 0 4px 14px rgba(10, 122, 75, .12);
+	outline: none;
+}
+
+.webpo-card-action:hover {
+	transform: translateY(-1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.webpo-card,
+	.webpo-card-action:hover {
+		transition: none;
+		transform: none;
+	}
+}
+
+.webpo-card-label {
+	color: #646970;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+}
+
+.webpo-card-value {
+	font-size: 26px;
+	font-weight: 700;
+	line-height: 1.15;
+	font-variant-numeric: tabular-nums;
+	color: #1d2327;
+}
+
+.webpo-card-hint,
+.webpo-card-sub {
+	color: #8c8f94;
+	font-size: 11px;
+}
+
+.webpo-card-action .webpo-card-hint {
+	color: #0a7a4b;
+}
+
+/* ---------- Size compare ---------- */
+
+.webpo-size-compare .description,
+.webpo-inline-desc {
+	margin-block: 0 14px;
+}
+
+.webpo-size-grid {
+	display: grid;
+	grid-template-columns: 1fr auto 1fr 1fr;
+	gap: 12px;
+	align-items: stretch;
+	margin-block-end: 14px;
+}
+
+@media (max-width: 782px) {
+	.webpo-size-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.webpo-size-arrow {
+		display: none;
+	}
+}
+
+.webpo-size-box {
+	background: #f8faf9;
+	border: 1px solid #e2e8e4;
+	border-radius: 12px;
+	padding: 14px 16px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.webpo-size-before {
+	border-inline-start: 4px solid #dba617;
+}
+
+.webpo-size-after {
+	border-inline-start: 4px solid #00a32a;
+}
+
+.webpo-size-diff {
+	border-inline-start: 4px solid #2271b1;
+	background: #f3f8fd;
+}
+
+.webpo-size-label {
+	color: #646970;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+}
+
+.webpo-size-value {
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 1.2;
+	font-variant-numeric: tabular-nums;
+}
+
+.webpo-size-sub {
+	color: #2271b1;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.webpo-size-arrow {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 22px;
+	color: #8c8f94;
+	padding-inline: 4px;
+}
+
+.webpo-size-bar {
+	height: 10px;
+	background: #fcf9e8;
+	border: 1px solid #e8e0c0;
+	border-radius: 999px;
+	overflow: hidden;
+	margin-block-end: 8px;
+}
+
+.webpo-size-bar-fill {
+	height: 100%;
+	width: 0;
+	background: linear-gradient(90deg, #00a32a, #0a7a4b);
+	transition: width .4s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.webpo-size-bar-fill { transition: none; }
+}
+
+/* ---------- Panels / progress ---------- */
+
+.webpo-panel {
+	background: #fff;
+	border: 1px solid #e2e4e7;
+	border-radius: 14px;
+	padding: 18px 20px;
+	margin-block-end: 16px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, .03);
+}
+
+.webpo-panel h2 {
+	margin-block: 0 12px;
+	font-size: 15px;
+}
+
+.webpo-panel-head {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 12px;
+	margin-block-end: 12px;
+}
+
+.webpo-panel-head h2 {
+	margin: 0;
+}
+
+.webpo-badge {
+	display: inline-block;
+	padding: 4px 11px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+.webpo-badge.is-scanning,
+.webpo-badge.is-converting,
+.webpo-badge.is-verifying {
+	background: #e7f3ff;
+	color: #135e96;
+}
+
+.webpo-badge.is-paused {
+	background: #fcf9e8;
+	color: #8a6d00;
+}
+
+.webpo-badge.is-deleting {
+	background: #fcf0f1;
+	color: #a00;
+}
+
+.webpo-progress {
+	height: 14px;
+	background: #f0f0f1;
+	border-radius: 7px;
+	overflow: hidden;
+}
+
+.webpo-progress-bar {
+	height: 100%;
+	width: 0;
+	background: linear-gradient(90deg, #00a32a, #0a7a4b);
+	transition: width .4s ease;
+}
+
+.webpo-progress.is-active .webpo-progress-bar {
+	background-image: linear-gradient(45deg, rgba(255, 255, 255, .25) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, .25) 50%, rgba(255, 255, 255, .25) 75%, transparent 75%, transparent);
+	background-size: 20px 20px;
+	animation: webpo-stripes 1s linear infinite;
+}
+
+@keyframes webpo-stripes {
+	from { background-position: 20px 0; }
+	to { background-position: 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.webpo-progress.is-active .webpo-progress-bar { animation: none; }
+	.webpo-progress-bar { transition: none; }
+}
+
+.webpo-progress-text {
+	margin: 8px 0 4px;
+	font-variant-numeric: tabular-nums;
+}
+
+.webpo-muted {
+	color: #646970;
+	margin: 4px 0;
+}
+
+.webpo-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-block: 12px 8px;
+}
+
+.button-link.webpo-link-danger {
+	color: #b32d2e;
+}
+
+.button-link.webpo-link-danger:disabled {
+	color: #a7aaad;
+}
+
+/* ---------- File browser ---------- */
+
+.webpo-seg {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-block-end: 14px;
+	padding: 4px;
+	background: #f3f5f4;
+	border-radius: 12px;
+}
+
+.webpo-seg-btn {
+	appearance: none;
+	border: 0;
+	background: transparent;
+	border-radius: 9px;
+	padding: 8px 12px;
+	font: inherit;
+	font-size: 12px;
+	font-weight: 600;
+	color: #50575e;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.webpo-seg-btn span {
+	display: inline-block;
+	min-width: 1.5em;
+	padding: 1px 7px;
+	border-radius: 999px;
+	background: rgba(0, 0, 0, .06);
+	font-variant-numeric: tabular-nums;
+	font-size: 11px;
+}
+
+.webpo-seg-btn:hover {
+	background: rgba(255, 255, 255, .7);
+}
+
+.webpo-seg-btn.is-active {
+	background: #fff;
+	color: #0a7a4b;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+}
+
+.webpo-seg-btn.is-active span {
+	background: #edf7f1;
+	color: #0a7a4b;
+}
+
+.webpo-list-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	margin-block-end: 10px;
+	color: #646970;
+	font-size: 13px;
+}
+
+.webpo-list-pager {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.webpo-list-body {
+	border: 1px solid #e2e4e7;
+	border-radius: 12px;
+	overflow: hidden;
+	background: #fff;
+}
+
+.webpo-list-body .webpo-table {
+	margin: 0;
+	border: 0;
+	border-radius: 0;
+}
+
+.webpo-list-body .webpo-muted {
+	padding: 16px;
+}
+
+.webpo-list-empty {
+	padding: 28px 16px;
+	text-align: center;
+	color: #646970;
+}
+
+.webpo-edit-link {
+	white-space: nowrap;
+}
+
+/* ---------- Delivery chips ---------- */
+
+.webpo-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-block-end: 12px;
+}
+
+.webpo-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 12px;
+	border-radius: 999px;
+	border: 1px solid #e2e4e7;
+	background: #f8f9f8;
+	font-size: 12px;
+	color: #50575e;
+}
+
+.webpo-chip.is-on {
+	background: #edf7f1;
+	border-color: #b8e0c8;
+	color: #1d2327;
+}
+
+.webpo-chip.is-off {
+	opacity: .72;
+}
+
+.webpo-status-list {
+	margin: 0 0 8px;
+}
+
+.webpo-status-list li {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.webpo-dot {
+	width: 9px;
+	height: 9px;
+	border-radius: 50%;
+	background: #c3c4c7;
+	flex: none;
+}
+
+.webpo-dot.is-ok { background: #00a32a; }
+.webpo-dot.is-error { background: #d63638; }
+.webpo-dot.is-off { background: #c3c4c7; }
+
+/* ---------- Tools ---------- */
+
+.webpo-tools {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+	gap: 12px;
+}
+
+.webpo-tool {
+	border: 1px solid #eef0ef;
+	border-radius: 12px;
+	padding: 14px 15px;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	background: #fafbfa;
+}
+
+.webpo-tool h3 {
+	margin: 0 0 6px;
+	font-size: 14px;
+}
+
+.webpo-tool p {
+	margin: 0 0 10px;
+	flex: 1;
+}
+
+.webpo-tool-danger {
+	border-color: #f5c2c3;
+	background: #fff8f8;
+}
+
+.button.webpo-button-danger {
+	color: #b32d2e;
+	border-color: #b32d2e;
+}
+
+.button.webpo-button-danger:hover:not(:disabled) {
+	background: #b32d2e;
+	color: #fff;
+}
+
+/* ---------- Tables / diagnostics ---------- */
+
+.webpo-table td,
+.webpo-table th {
+	vertical-align: top;
+}
+
+.webpo-group-row th {
+	background: #f6f7f7;
+	font-weight: 600;
+}
+
+.webpo-col-status {
+	width: 80px;
+}
+
+.webpo-col-label {
+	width: 260px;
+	font-weight: 500;
+}
+
+.webpo-status {
+	display: inline-block;
+	padding: 1px 8px;
+	border-radius: 10px;
+	font-size: 11px;
+	font-weight: 600;
+	background: #f0f0f1;
+}
+
+.webpo-status.is-ok { background: #edfaef; color: #006b1b; }
+.webpo-status.is-warning { background: #fcf9e8; color: #8a6d00; }
+.webpo-status.is-error { background: #fcf0f1; color: #a00; }
+.webpo-status.is-info { background: #f0f6fc; color: #135e96; }
+
+.webpo-help {
+	margin: 4px 0 0;
+	white-space: pre-wrap;
+	font-family: inherit;
+	color: #646970;
+	font-size: 12px;
+}
+
+.webpo-file {
+	word-break: break-all;
+	direction: ltr;
+	text-align: start;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+}
+
+.webpo-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin-block-end: 2px;
+}
+
+.webpo-inline {
+	margin-inline-end: 16px;
+}
+
+.webpo-credit {
+	color: #646970;
+	font-size: 12px;
+	text-align: center;
+	margin-block-start: 24px;
+}
